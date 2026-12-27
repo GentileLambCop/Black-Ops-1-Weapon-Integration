@@ -1,0 +1,147 @@
+  0:00 ------------------------------------------------------------
+  0:00 InitGame: \com_maxclients\12\fs_game\mods/bo1_mp_arsenal\g_gametype\gun\g_randomSeed\0\gamename\PT6MP\mapname\mp_nuketown_2020\playlist_enabled\0\playlist_entry\0\protocol\2091\scr_team_fftype\0\shortversion\r5354\sv_allowAimAssist\1\sv_allowAnonymous\0\sv_clientFpsLimit\0\sv_disableClientConsole\0\sv_hostname\Private Match\sv_maxclients\12\sv_maxPing\0\sv_minPing\0\sv_patch_dsr50\0\sv_privateClients\0\sv_privateClientsForClients\0\sv_pure\0\sv_voice\1
+  0:00 InitGame: \com_maxclients\12\fs_game\mods/bo1_mp_arsenal\g_gametype\gun\g_randomSeed\0\gamename\PT6MP\mapname\mp_nuketown_2020\playlist_enabled\0\playlist_entry\0\protocol\2091\scr_team_fftype\0\shortversion\r5354\sv_allowAimAssist\1\sv_allowAnonymous\0\sv_clientFpsLimit\0\sv_disableClientConsole\0\sv_hostname\Private Match\sv_maxclients\12\sv_maxPing\0\sv_minPing\0\sv_patch_dsr50\0\sv_privateClients\0\sv_privateClientsForClients\0\sv_pure\0\sv_voice\1\g_logTimeStampInSeconds\0
+  0:00 J;6620353;0;Goybaka88
+  0:33 J;0;1;[3arc]TJSchneider
+  0:33 J;0;2;[3arc]VKSharma
+  0:34 K;0;1;allies;[3arc]TJSchneider;0;-1;allies;[3arc]TJSchneider;none;100000;MOD_SUICIDE;none
+  0:34 J;0;3;[3arc]MCG Gordon
+  0:36 D;0;2;allies;[3arc]VKSharma;0;3;allies;[3arc]MCG Gordon;bo1_makarov_mp+dualclip;24;MOD_PISTOL_BULLET;left_leg_upper
+  0:36 D;0;2;allies;[3arc]VKSharma;0;3;allies;[3arc]MCG Gordon;bo1_makarov_mp+dualclip;28;MOD_PISTOL_BULLET;left_leg_upper
+  0:41 D;0;2;allies;[3arc]VKSharma;0;3;allies;[3arc]MCG Gordon;bo1_makarov_mp+dualclip;29;MOD_PISTOL_BULLET;torso_mid
+  0:42 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_makarov_mp+dualclip;6;MOD_PISTOL_BULLET;left_leg_upper
+  0:42 D;0;3;allies;[3arc]MCG Gordon;0;2;allies;[3arc]VKSharma;bo1_makarov_mp+dualclip;30;MOD_PISTOL_BULLET;left_leg_lower
+  0:42 K;0;2;allies;[3arc]VKSharma;0;3;allies;[3arc]MCG Gordon;bo1_makarov_mp+dualclip;30;MOD_PISTOL_BULLET;torso_lower
+  0:43 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_makarov_mp+dualclip;6;MOD_PISTOL_BULLET;right_leg_upper
+  0:43 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_makarov_mp+dualclip;6;MOD_PISTOL_BULLET;left_leg_upper
+  0:46 D;6620353;0;axis;Goybaka88;0;3;allies;[3arc]MCG Gordon;bo1_makarov_mp+dualclip;35;MOD_PISTOL_BULLET;left_leg_upper
+  0:47 D;6620353;0;axis;Goybaka88;0;3;allies;[3arc]MCG Gordon;bo1_makarov_mp+dualclip;38;MOD_PISTOL_BULLET;right_hand
+  0:47 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_makarov_mp+dualclip;39;MOD_PISTOL_BULLET;right_arm_lower
+  0:48 K;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_makarov_mp+dualclip;39;MOD_PISTOL_BULLET;right_leg_upper
+  0:53 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_m1911_mp+silencer;40;MOD_PISTOL_BULLET;left_arm_upper
+  0:54 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_m1911_mp+silencer;40;MOD_PISTOL_BULLET;left_arm_lower
+  0:54 K;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_m1911_mp+silencer;40;MOD_PISTOL_BULLET;left_arm_lower
+  1:00 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_python_mp+dualclip;48;MOD_PISTOL_BULLET;right_arm_lower
+  1:00 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_python_mp+dualclip;47;MOD_PISTOL_BULLET;torso_mid
+  1:00 D;6620353;0;axis;Goybaka88;0;2;allies;[3arc]VKSharma;bo1_makarov_mp+dualclip;36;MOD_PISTOL_BULLET;right_leg_upper
+  1:00 K;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_python_mp+dualclip;48;MOD_PISTOL_BULLET;torso_lower
+  1:03 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_spas_mp+fastads;29;MOD_PISTOL_BULLET;torso_mid
+  1:03 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_spas_mp+fastads;29;MOD_PISTOL_BULLET;torso_mid
+  1:04 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_spas_mp+fastads;30;MOD_HEAD_SHOT;head
+  1:04 K;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_spas_mp+fastads;30;MOD_PISTOL_BULLET;left_arm_lower
+  1:12 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_hs10_mp+dualclip;30;MOD_HEAD_SHOT;head
+  1:12 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_hs10_mp+dualclip;30;MOD_PISTOL_BULLET;left_arm_upper
+  1:12 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_hs10_mp+dualclip;30;MOD_PISTOL_BULLET;left_leg_upper
+  1:12 K;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_hs10_mp+dualclip;30;MOD_PISTOL_BULLET;left_leg_upper
+  1:17 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_pm63_mp+stalker;30;MOD_PISTOL_BULLET;torso_lower
+  1:17 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_pm63_mp+stalker;30;MOD_PISTOL_BULLET;torso_lower
+  1:17 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_pm63_mp+stalker;30;MOD_PISTOL_BULLET;torso_lower
+  1:17 K;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_pm63_mp+stalker;30;MOD_PISTOL_BULLET;torso_mid
+  1:20 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_skorpion_mp+fastads;20;MOD_PISTOL_BULLET;right_leg_upper
+  1:20 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_skorpion_mp+fastads;20;MOD_PISTOL_BULLET;right_leg_upper
+  1:20 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_skorpion_mp+fastads;20;MOD_PISTOL_BULLET;left_arm_upper
+  1:20 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_skorpion_mp+fastads;20;MOD_PISTOL_BULLET;left_arm_lower
+  1:21 K;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_skorpion_mp+fastads;50;MOD_PISTOL_BULLET;torso_mid
+  1:23 D;6620353;0;axis;Goybaka88;0;1;axis;[3arc]TJSchneider;bo1_makarov_mp+dualclip;36;MOD_PISTOL_BULLET;right_leg_lower
+  1:25 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_uzi_mp+steadyaim;30;MOD_PISTOL_BULLET;right_arm_upper
+  1:26 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_uzi_mp+steadyaim;30;MOD_PISTOL_BULLET;right_arm_lower
+  1:26 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_uzi_mp+steadyaim;30;MOD_PISTOL_BULLET;left_arm_upper
+  1:27 K;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_uzi_mp+steadyaim;30;MOD_PISTOL_BULLET;left_arm_upper
+  1:33 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_commando_mp+dualoptic;48;MOD_HEAD_SHOT;head
+  1:33 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_commando_mp+dualoptic;40;MOD_RIFLE_BULLET;neck
+  1:33 K;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_commando_mp+dualoptic;40;MOD_RIFLE_BULLET;right_arm_upper
+  1:37 D;0;2;allies;[3arc]VKSharma;0;1;axis;[3arc]TJSchneider;bo1_makarov_mp+dualclip;25;MOD_PISTOL_BULLET;right_leg_upper
+  1:37 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_m14_mp+dualclip;50;MOD_RIFLE_BULLET;torso_upper
+  1:37 K;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_m14_mp+dualclip;50;MOD_RIFLE_BULLET;torso_upper
+  1:43 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_galil_mp+fastads;40;MOD_RIFLE_BULLET;torso_mid
+  1:43 D;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_galil_mp+fastads;40;MOD_RIFLE_BULLET;torso_upper
+  1:43 K;0;1;axis;[3arc]TJSchneider;6620353;0;axis;Goybaka88;bo1_galil_mp+fastads;40;MOD_RIFLE_BULLET;torso_upper
+  1:47 D;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_m60_mp+extclip;50;MOD_RIFLE_BULLET;torso_lower
+  1:47 K;0;3;allies;[3arc]MCG Gordon;6620353;0;axis;Goybaka88;bo1_m60_mp+extclip;50;MOD_RIFLE_BULLET;torso_lower
+  1:51 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_rpk_mp+silencer;40;MOD_RIFLE_BULLET;torso_lower
+  1:51 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_rpk_mp+silencer;40;MOD_RIFLE_BULLET;torso_lower
+  1:51 K;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_rpk_mp+silencer;40;MOD_RIFLE_BULLET;torso_lower
+  2:00 D;0;1;axis;[3arc]TJSchneider;;-1;world;;none;3;MOD_FALLING;none
+  2:03 D;6620353;0;axis;Goybaka88;0;2;allies;[3arc]VKSharma;bo1_makarov_mp+dualclip;40;MOD_PISTOL_BULLET;torso_upper
+  2:04 D;0;2;allies;[3arc]VKSharma;6620353;0;axis;Goybaka88;bo1_wa2000_mp+fmj;70;MOD_RIFLE_BULLET;torso_upper
+  2:04 D;0;3;allies;[3arc]MCG Gordon;0;1;axis;[3arc]TJSchneider;bo1_makarov_mp+dualclip;40;MOD_PISTOL_BULLET;torso_lower
+  2:04 D;6620353;0;axis;Goybaka88;0;2;allies;[3arc]VKSharma;bo1_makarov_mp+dualclip;40;MOD_PISTOL_  0:00 ------------------------------------------------------------
+  0:00 InitGame: \com_maxclients\15\fs_game\mods/bo1_mp_arsenal\g_gametype\gun\g_randomSeed\0\gamename\PT6MP\mapname\mp_nuketown_2020\playlist_enabled\0\playlist_entry\0\protocol\2091\scr_team_fftype\0\shortversion\r5354\sv_allowAimAssist\1\sv_allowAnonymous\0\sv_clientFpsLimit\0\sv_disableClientConsole\0\sv_hostname\Private Match\sv_maxclients\12\sv_maxPing\0\sv_minPing\0\sv_patch_dsr50\0\sv_privateClients\0\sv_privateClientsForClients\0\sv_pure\0\sv_voice\1
+  0:00 InitGame: \com_maxclients\15\fs_game\mods/bo1_mp_arsenal\g_gametype\gun\g_randomSeed\0\gamename\PT6MP\mapname\mp_nuketown_2020\playlist_enabled\0\playlist_entry\0\protocol\2091\scr_team_fftype\0\shortversion\r5354\sv_allowAimAssist\1\sv_allowAnonymous\0\sv_clientFpsLimit\0\sv_disableClientConsole\0\sv_hostname\Private Match\sv_maxclients\12\sv_maxPing\0\sv_minPing\0\sv_patch_dsr50\0\sv_privateClients\0\sv_privateClientsForClients\0\sv_pure\0\sv_voice\1\g_logTimeStampInSeconds\0
+  0:00 J;6620353;0;Goybaka88
+  0:16 J;0;1;[3arc]RFeltrin
+  0:16 J;0;2;[3arc]SJCrowe
+  0:17 J;0;3;[3arc]BNandakumar
+  0:17 K;0;2;axis;[3arc]SJCrowe;0;-1;axis;[3arc]SJCrowe;none;100000;MOD_SUICIDE;none
+  0:22 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;fnp45_mp+dw;22;MOD_PISTOL_BULLET;left_hand
+  0:23 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;fnp45_mp+dw;55;MOD_PISTOL_BULLET;torso_lower
+  0:23 K;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;fnp45_mp+dw;55;MOD_PISTOL_BULLET;torso_mid
+  0:23 D;0;2;allies;[3arc]SJCrowe;0;3;allies;[3arc]BNandakumar;fnp45_mp+dw;55;MOD_PISTOL_BULLET;left_hand
+  0:24 K;0;2;allies;[3arc]SJCrowe;0;3;allies;[3arc]BNandakumar;fnp45_mp+dw;55;MOD_PISTOL_BULLET;torso_lower
+  0:30 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_cz75dw_mp+reflex;40;MOD_PISTOL_BULLET;left_hand
+  0:30 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_cz75dw_mp+reflex;40;MOD_PISTOL_BULLET;left_hand
+  0:30 K;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_cz75dw_mp+reflex;40;MOD_PISTOL_BULLET;left_arm_upper
+  0:32 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;fiveseven_mp+reflex;45;MOD_PISTOL_BULLET;torso_lower
+  0:33 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;fiveseven_mp+reflex;45;MOD_PISTOL_BULLET;torso_lower
+  0:33 K;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;fiveseven_mp+reflex;45;MOD_PISTOL_BULLET;torso_lower
+  0:40 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_spas_mp+silencer;30;MOD_HEAD_SHOT;head
+  0:40 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_spas_mp+silencer;30;MOD_PISTOL_BULLET;torso_mid
+  0:40 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_spas_mp+silencer;30;MOD_PISTOL_BULLET;torso_mid
+  0:40 K;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_spas_mp+silencer;30;MOD_PISTOL_BULLET;torso_upper
+  0:44 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_ithaca_mp+silencer;19;MOD_PISTOL_BULLET;right_arm_upper
+  0:45 D;6620353;0;axis;Goybaka88;0;1;axis;[3arc]RFeltrin;fnp45_mp+dw;45;MOD_PISTOL_BULLET;left_leg_lower
+  0:46 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_ithaca_mp+silencer;40;MOD_PISTOL_BULLET;left_arm_lower
+  0:47 K;6620353;0;axis;Goybaka88;0;1;axis;[3arc]RFeltrin;fnp45_mp+dw;55;MOD_PISTOL_BULLET;torso_lower
+  0:51 K;0;3;allies;[3arc]BNandakumar;0;1;axis;[3arc]RFeltrin;knife_mp;154;MOD_MELEE;torso_mid
+  0:53 D;0;1;axis;[3arc]RFeltrin;0;2;allies;[3arc]SJCrowe;fnp45_mp+dw;76;MOD_HEAD_SHOT;head
+  0:55 D;0;2;allies;[3arc]SJCrowe;0;1;axis;[3arc]RFeltrin;fnp45_mp+dw;55;MOD_PISTOL_BULLET;torso_lower
+  0:57 K;0;2;allies;[3arc]SJCrowe;0;1;axis;[3arc]RFeltrin;fnp45_mp+dw;55;MOD_PISTOL_BULLET;right_hand
+  0:57 K;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_ithaca_mp+silencer;60;MOD_HEAD_SHOT;head
+  1:01 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;mp7_mp+extclip;33;MOD_PISTOL_BULLET;left_arm_upper
+  1:02 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;mp7_mp+extclip;33;MOD_PISTOL_BULLET;torso_upper
+  1:02 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;mp7_mp+extclip;33;MOD_PISTOL_BULLET;left_arm_upper
+  1:02 D;6620353;0;axis;Goybaka88;0;1;axis;[3arc]RFeltrin;bo1_cz75dw_mp+reflex;39;MOD_PISTOL_BULLET;left_leg_lower
+  1:02 D;6620353;0;axis;Goybaka88;0;1;axis;[3arc]RFeltrin;bo1_cz75dw_mp+reflex;39;MOD_PISTOL_BULLET;left_leg_lower
+  1:03 K;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;mp7_mp+extclip;33;MOD_PISTOL_BULLET;right_foot
+  1:05 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_pm63_mp+reflex;30;MOD_PISTOL_BULLET;left_arm_upper
+  1:05 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_pm63_mp+reflex;30;MOD_PISTOL_BULLET;torso_lower
+  1:05 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_pm63_mp+reflex;30;MOD_PISTOL_BULLET;torso_lower
+  1:05 K;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_pm63_mp+reflex;30;MOD_PISTOL_BULLET;torso_lower
+  1:11 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_kiparis_mp+dualclip;33;MOD_HEAD_SHOT;head
+  1:11 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_kiparis_mp+dualclip;30;MOD_PISTOL_BULLET;torso_lower
+  1:12 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_kiparis_mp+dualclip;30;MOD_PISTOL_BULLET;torso_upper
+  1:12 K;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_kiparis_mp+dualclip;30;MOD_PISTOL_BULLET;right_arm_lower
+  1:18 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_fnfal_mp+dualoptic;50;MOD_RIFLE_BULLET;torso_lower
+  1:18 K;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;bo1_fnfal_mp+dualoptic;50;MOD_RIFLE_BULLET;torso_lower
+  1:20 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;tar21_mp+grip;40;MOD_RIFLE_BULLET;torso_lower
+  1:20 D;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;tar21_mp+grip;40;MOD_RIFLE_BULLET;torso_lower
+  1:21 K;0;3;allies;[3arc]BNandakumar;6620353;0;axis;Goybaka88;tar21_mp+grip;40;MOD_RIFLE_BULLET;torso_lower
+  1:24 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_m16_mp+steadyaim;40;MOD_RIFLE_BULLET;torso_upper
+  1:24 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_m16_mp+steadyaim;48;MOD_HEAD_SHOT;head
+  1:24 D;6620353;0;axis;Goybaka88;0;2;allies;[3arc]SJCrowe;fnp45_mp+dw;45;MOD_PISTOL_BULLET;left_arm_lower
+  1:25 K;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;bo1_m16_mp+steadyaim;40;MOD_RIFLE_BULLET;torso_mid
+  1:30 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;qbb95_mp+rangefinder;35;MOD_RIFLE_BULLET;torso_mid
+  1:30 D;6620353;0;axis;Goybaka88;0;1;axis;[3arc]RFeltrin;bo1_cz75dw_mp+reflex;40;MOD_PISTOL_BULLET;torso_lower
+  1:30 D;6620353;0;axis;Goybaka88;0;1;axis;[3arc]RFeltrin;bo1_cz75dw_mp+reflex;40;MOD_PISTOL_BULLET;torso_lower
+  1:30 D;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;qbb95_mp+rangefinder;35;MOD_HEAD_SHOT;head
+  1:30 K;0;1;axis;[3arc]RFeltrin;6620353;0;axis;Goybaka88;qbb95_mp+rangefinder;35;MOD_RIFLE_BULLET;torso_upper
+  1:33 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;lsat_mp+rangefinder;13;MOD_RIFLE_BULLET;left_leg_upper
+  1:33 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;lsat_mp+rangefinder;12;MOD_RIFLE_BULLET;left_leg_upper
+  1:33 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;lsat_mp+rangefinder;14;MOD_RIFLE_BULLET;right_leg_upper
+  1:33 D;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;lsat_mp+rangefinder;40;MOD_RIFLE_BULLET;torso_mid
+  1:33 K;0;2;allies;[3arc]SJCrowe;6620353;0;axis;Goybaka88;lsat_mp+rangefinder;40;MOD_RIFLE_BULLET;torso_lower
+  1:36 D;6620353;0;axis;Goybaka88;0;3;allies;[3arc]BNandakumar;fnp45_mp+dw;55;MOD_PISTOL_BULLET;neck
+  1:39 K;6620353;0;axis;Goybaka88;0;3;allies;[3arc]BNandakumar;knife_mp;153;MOD_MELEE;neck
+  1:44 D;0;3;allies;[3arc]BNandakumar;0;2;allies;[3arc]SJCrowe;fnp45_mp+dw;55;MOD_PISTOL_BULLET;torso_lower
+  1:45 D;0;2;allies;[3arc]SJCrowe;0;3;allies;[3arc]BNandakumar;fnp45_mp+dw;76;MOD_HEAD_SHOT;head
+  1:45 K;0;3;allies;[3arc]BNandakumar;0;2;allies;[3arc]SJCrowe;fnp45_mp+dw;55;MOD_PISTOL_BULLET;right_arm_lower
+  1:47 K;0;1;axis;[3arc]RFeltrin;0;2;allies;[3arc]SJCrowe;knife_mp;150;MOD_MELEE;right_hand
+  1:52 D;6620353;0;axis;Goybaka88;0;2;allies;[3arc]SJCrowe;fnp45_mp+dw;55;MOD_PISTOL_BULLET;left_arm_upper
+  1:52 D;0;2;  0:00 ------------------------------------------------------------
+  0:00 InitGame: \com_maxclients\12\fs_game\mods/bo1_mp_arsenal\g_gametype\dm\g_randomSeed\0\gamename\PT6MP\mapname\mp_nuketown_2020\playlist_enabled\0\playlist_entry\0\protocol\2091\scr_team_fftype\0\shortversion\r5354\sv_allowAimAssist\1\sv_allowAnonymous\0\sv_clientFpsLimit\0\sv_disableClientConsole\0\sv_hostname\Private Match\sv_maxclients\12\sv_maxPing\0\sv_minPing\0\sv_patch_dsr50\0\sv_privateClients\0\sv_privateClientsForClients\0\sv_pure\0\sv_voice\1
+  0:00 InitGame: \com_maxclients\12\fs_game\mods/bo1_mp_arsenal\g_gametype\dm\g_randomSeed\0\gamename\PT6MP\mapname\mp_nuketown_2020\playlist_enabled\0\playlist_entry\0\protocol\2091\scr_team_fftype\0\shortversion\r5354\sv_allowAimAssist\1\sv_allowAnonymous\0\sv_clientFpsLimit\0\sv_disableClientConsole\0\sv_hostname\Private Match\sv_maxclients\12\sv_maxPing\0\sv_minPing\0\sv_patch_dsr50\0\sv_privateClients\0\sv_privateClientsForClients\0\sv_pure\0\sv_voice\1\g_logTimeStampInSeconds\0
+  0:00 J;6620353;0;Goybaka88
+  1:05 K;6620353;0;allies;Goybaka88;6620353;-1;allies;Goybaka88;none;100000;MOD_SUICIDE;none
+  1:18 ExitLevel: executed
+  1:18 ShutdownGame:
+  1:18 ------------------------------------------------------------
