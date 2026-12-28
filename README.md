@@ -52,4 +52,4 @@ BO1 Multiplayer weapon names:
 
 Converted BO1 texture images: 319 T6 IWI files.
 Gun Game Settings > Weapon Selection: choose Normal for the stock BO2 Gun Game progression, or Random for the mixed BO1/BO2 progression.
-Random Gun Game uses 20 tiers: 3 pistols, 2 shotguns, 3 SMGs, 3 assault rifles, 2 LMGs, 3 snipers, 2 launchers, then Crossbow and Ballistic Knife. Each tier mixes BO1 and BO2 weapons from its category except the two launcher tiers, which use the stock Gun Game SMAW and USRPG launchers to avoid launcher kill events that did not advance progression. Random compatible attachments are added only to BO2 firearms.
+Gun Game Settings > Weapon Selection: choose Complete Random to get an extended gun game experience with 25 weapons from both Black Ops 1 and 2 weapon pulls with random attachments for both and random camos for the Black Ops 2 weapons (excluding the peacekeeper and DLC weapon skins incase of players not owning said DLCs)

@@ -1,6 +1,6 @@
 {
   "name": "Black Ops 1 Weapon Integration",
-  "author": "Local build",
-  "description": "Black Ops 1 Weapon Integration for T6 with selectable stock Gun Game or mixed BO1/BO2 randomized tiers; random attachments apply to BO2 weapons only, and the launcher tiers use stock BO2 weapons.",
-  "version": "1.12-selectable-mixed-bo1-bo2-gungame"
+  "author": "GentileLambChop",
+  "description": "Black Ops 1 Weapons added into Black Ops 2 (Multiplayer) with an added Gun Game update because Gun games fun.",
+  "version": "2.0"
 }
